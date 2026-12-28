@@ -28,6 +28,8 @@ b{color:#fff}
 .nota{font-size:15px;color:#A9ACB3}
 .bajar{display:flex;align-items:center;justify-content:center;min-height:68px;margin:24px 0 10px;border-radius:18px;background:#38BDF8;color:#06202E;font-weight:800;font-size:23px;text-decoration:none}
 .bajar:active{background:#7DD3FC}
+#ayuda{background:#1D1F23;border-radius:18px;padding:16px 18px;margin:0 0 14px}
+.chrome{display:flex;align-items:center;justify-content:center;min-height:56px;margin:14px 0 10px;border-radius:14px;background:#292C32;color:#fff;font-weight:700;text-decoration:none}
 a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
 ol{padding:0;list-style:none;counter-reset:n}
 ol li{counter-increment:n;position:relative;padding:0 0 18px 50px}
@@ -47,6 +49,11 @@ details p{padding-bottom:18px}
 <div class="cuadro"><strong>✓ CONVIENE</strong><dl><div><dt>Por km</dt><dd>$12.30</dd></div><div><dt>Por hora</dt><dd>$313</dd></div><div><dt>Pago</dt><dd>$83.70</dd></div></dl></div>
 <p class="nota">Ejemplo del cuadro.</p>
 <a class="bajar" href="Chamba-Inteligente.apk" download>Descargar</a>
+<div id="ayuda" role="status" hidden>
+<p><b id="titulo">Descargando…</b> <span id="texto">Búscala en las notificaciones o en Descargas. Si no empieza, abre esta página en Chrome.</span></p>
+<a class="chrome" href="intent://chamba-inteligente.github.io/#Intent;scheme=https;package=com.android.chrome;end">Abrir en Chrome</a>
+<p class="nota">¿No se abre? Escribe en Chrome: <b>chamba-inteligente.github.io</b></p>
+</div>
 <p class="nota">Versión 18, 53 MB. Para Android 11 o más nuevo. No necesitas crear una cuenta para descargarla.</p>
 
 <h2>Antes de instalarla</h2>
@@ -71,5 +78,18 @@ details p{padding-bottom:18px}
 <details><summary>¿Dónde queda mi historial?</summary><p>Solo en tu celular.</p></details>
 <details><summary>¿Qué se guarda en internet?</summary><p>Si entras con Google: tu nombre, tu correo, tu foto y las fechas de entrada y de pago.</p></details>
 </main>
+<script>
+(function () {
+  var ayuda = document.getElementById('ayuda');
+  // Ventanas internas de otras apps (Claude, Facebook, TikTok…): muchas no dejan descargar.
+  if (/; wv\)|FBAN|FBAV|Instagram|BytedanceWebview|musical_ly/i.test(navigator.userAgent)) {
+    document.getElementById('titulo').textContent = 'Abre esta página en Chrome para descargar.';
+    document.getElementById('texto').textContent = 'Desde aquí es posible que el botón no funcione.';
+    ayuda.hidden = false;
+  } else {
+    document.querySelector('.bajar').addEventListener('click', function () { ayuda.hidden = false; });
+  }
+})();
+</script>
 </body>
 </html>
