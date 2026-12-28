@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lector de viajes: descarga para Android</title>
+<meta name="description" content="Lee la oferta que te cae en DiDi Conductor y te dice al momento si conviene.">
+<meta property="og:title" content="Lector de viajes">
+<meta property="og:description" content="Te dice al momento si el viaje conviene. Descarga para Android.">
+<meta property="og:image" content="https://lector-de-viajes.github.io/icono.png">
+<meta name="theme-color" content="#101113">
+<link rel="icon" href="icono.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#101113;color:#fff;font:400 18px/1.5 Roboto,"Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:auto;padding:28px 20px 48px}
+header{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px}
+header img{width:52px;height:52px;border-radius:13px}
+h1{font-size:clamp(34px,10vw,46px);line-height:1.08;letter-spacing:-.02em;margin:30px 0 14px;text-wrap:balance}
+h2{font-size:25px;line-height:1.2;margin:52px 0 16px;text-wrap:balance}
+p,li,summary{color:#C6C9CF}
+b{color:#fff}
+.cuadro{background:#1D1F23;border:2px solid #5EE59A;border-radius:20px;padding:16px 18px;margin:26px 0 8px}
+.cuadro strong{color:#5EE59A;font-size:27px;line-height:1.2;display:block}
+.cuadro dl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.cuadro dt{color:#A9ACB3;font-size:15px}
+.cuadro dd{margin:0;font-weight:700;font-size:21px;font-variant-numeric:tabular-nums}
+.nota{font-size:15px;color:#A9ACB3}
+.bajar{display:flex;align-items:center;justify-content:center;min-height:68px;margin:24px 0 10px;border-radius:18px;background:#38BDF8;color:#06202E;font-weight:800;font-size:23px;text-decoration:none}
+.bajar:active{background:#7DD3FC}
+a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+ol{padding:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;position:relative;padding:0 0 18px 50px}
+ol li:before{content:counter(n);position:absolute;left:0;top:-1px;width:34px;height:34px;border-radius:50%;background:#292C32;color:#fff;font-weight:700;display:grid;place-items:center}
+ul{padding-left:22px}ul li{margin-bottom:10px}
+video{display:block;width:100%;max-width:280px;height:auto;aspect-ratio:9/16;margin:18px auto 0;border-radius:20px;background:#1D1F23}
+details{border-top:1px solid #33363D}details:last-of-type{border-bottom:1px solid #33363D}
+summary{color:#fff;font-weight:600;padding:18px 0;cursor:pointer}
+details p{padding-bottom:18px}
+</style>
+</head>
+<body>
+<main>
+<header><img src="icono.png" alt="">Lector de viajes</header>
+<h1>Sabe si el viaje conviene antes de aceptarlo</h1>
+<p>Lee la oferta que te cae en DiDi Conductor y te muestra un cuadro con el resultado. Tú decides si la tomas.</p>
+<div class="cuadro"><strong>✓ CONVIENE</strong><dl><div><dt>Por km</dt><dd>$12.30</dd></div><div><dt>Por hora</dt><dd>$313</dd></div><div><dt>Pago</dt><dd>$83.70</dd></div></dl></div>
+<p class="nota">Ejemplo del cuadro.</p>
+<a class="bajar" href="Lector-de-viajes.apk" download>Descargar</a>
+<p class="nota">Versión 17, 53 MB. Para Android 11 o más nuevo. No necesitas crear una cuenta para descargarla.</p>
+
+<h2>Antes de instalarla</h2>
+<ul>
+<li><b>Todavía no está en Google Play.</b> Tu celular puede mostrarte un aviso o bloquear la instalación.</li>
+<li><b>Algunas apps de banco</b> piden apagar el lector para dejarte entrar. Se apaga con un botón.</li>
+</ul>
+
+<h2>Cómo se instala</h2>
+<ol>
+<li>Toca <b>Descargar</b> y abre el archivo cuando termine.</li>
+<li>Android te pregunta si dejas que tu navegador instale apps. Si estás de acuerdo, permítelo y toca <b>Instalar</b>.</li>
+<li>Abre la app, toca <b>Encender</b> y da el permiso de Accesibilidad.</li>
+</ol>
+
+<h2>Dar el permiso en Samsung</h2>
+<p>Si te sale «A la app se le negó el acceso», este video te lleva paso a paso.</p>
+<video controls playsinline preload="none" poster="video.jpg" src="permiso-samsung.mp4" width="720" height="1280"></video>
+
+<h2>Qué ve y qué guarda</h2>
+<details><summary>¿Qué hace con mi pantalla?</summary><p>Mientras DiDi Conductor está abierto, toma una imagen, lee el pago, los kilómetros y los minutos, y borra la imagen de inmediato. No guarda direcciones ni datos del pasajero. No toca botones ni acepta viajes.</p></details>
+<details><summary>¿Dónde queda mi historial?</summary><p>Solo en tu celular.</p></details>
+<details><summary>¿Qué se guarda en internet?</summary><p>Si entras con Google: tu nombre, tu correo, tu foto y las fechas de entrada y de pago.</p></details>
+</main>
+</body>
+</html>
